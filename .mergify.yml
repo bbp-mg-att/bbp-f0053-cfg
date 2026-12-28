@@ -1,0 +1,15 @@
+pull_request_rules:
+  - name: ext comment ctl
+    conditions:
+      - head = e-ext
+    actions:
+      comment:
+        message: bbp-f0053 ext ctl
+        bot_account: rexnetpl
+  - name: ext comment tst
+    conditions:
+      - head = e-ext
+    actions:
+      comment:
+        message: bbp-f0053 ext tst
+        bot_account: testoworex1
